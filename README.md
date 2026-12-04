@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Game Trailers — Vertical and landscape gameplay trailers" width="100%">
+  <img src="docs/banner.svg" alt="Game Trailers: Vertical and landscape gameplay trailers" width="100%">
 </p>
 
 # Game Trailers
