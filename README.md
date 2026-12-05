@@ -1,6 +1,19 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Game Trailers: Vertical and landscape gameplay trailers" width="100%">
+  <img src="docs/assets/brand/banner.png" alt="Game Trailers: Vertical and landscape gameplay trailers" width="100%">
 </p>
+
+<!-- vet-brand-kit:start -->
+<p align="center">
+  <img src="docs/assets/brand/logo.svg" alt="Game Trailers logo" width="60" height="60">
+</p>
+
+<p align="center">
+  <a href="https://github.com/mjyoke1111/game-trailers/releases"><img src="docs/assets/brand/btn-releases.svg" alt="Download Trailers"></a>
+  <a href="https://games.mjyoke1111.biz.id/"><img src="docs/assets/brand/btn-arcade.svg" alt="Play Arcade"></a>
+  <a href="SECURITY.md"><img src="docs/assets/brand/btn-security.svg" alt="Security"></a>
+</p>
+<!-- vet-brand-kit:end -->
+
 
 # Game Trailers
 
@@ -12,6 +25,13 @@ Gameplay trailers for small browser games: Neon Lanes, Galewarden, Hazard Pay, S
 Each trailer comes in two formats: vertical (9:16) for phones and landscape (16:9) for desktop.
 
 Download them from the [Releases](../../releases) page.
+
+
+<!-- vet-poster:start -->
+<p align="center">
+  <img src="docs/assets/brand/poster.png" alt="Game Trailers architecture overview" width="100%">
+</p>
+<!-- vet-poster:end -->
 
 ## What is in a release
 
