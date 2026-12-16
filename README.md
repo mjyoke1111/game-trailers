@@ -19,7 +19,7 @@
 
 Gameplay trailers for small browser games: Neon Lanes, Galewarden, Hazard Pay, Sunset Ridge Time Trial and Kanban Crew.
 
-<a href="LICENSE"><img alt="licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-7fd3b4?style=flat-square"></a>
+<a href="LICENSE"><img src="https://img.shields.io/github/license/mjyoke1111/game-trailers?style=for-the-badge&color=A78BFA&label=License" alt="License"></a>
 <a href="https://github.com/mjyoke1111/game-trailers/releases"><img alt="GitHub Release" src="https://img.shields.io/github/v/release/mjyoke1111/game-trailers?style=flat-square&color=58a6ff"></a>
 <a href="https://github.com/mjyoke1111/game-trailers/releases"><img src="https://img.shields.io/github/downloads/mjyoke1111/game-trailers/total?style=for-the-badge&color=22C55E&label=Total%20Downloads" alt="Total Downloads"></a>
 <a href="https://github.com/mjyoke1111/game-trailers/stargazers"><img src="https://img.shields.io/github/stars/mjyoke1111/game-trailers?style=for-the-badge&color=FBBF24&label=Stars" alt="GitHub Stars"></a>
