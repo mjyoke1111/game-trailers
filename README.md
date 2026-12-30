@@ -21,7 +21,7 @@ Gameplay trailers for small browser games: Neon Lanes, Galewarden, Hazard Pay, S
 
 <a href="LICENSE"><img src="docs/badge-license.svg" alt="License"></a>
 <a href="https://github.com/mjyoke1111/game-trailers/releases"><img alt="GitHub Release" src="docs/badge-release.svg"></a>
-<a href="https://github.com/mjyoke1111/game-trailers/releases"><img src="docs/badge-total-downloads.svg" alt="Total Downloads"></a>
+<a href="https://github.com/mjyoke1111/game-trailers/releases"><img src="https://badge-service.mjyoke1111.workers.dev/mjyoke1111/game-trailers.svg" alt="Total Downloads"></a>
 <a href="https://github.com/mjyoke1111/game-trailers/stargazers"><img src="docs/badge-stars.svg" alt="GitHub Stars"></a>
 <a href="https://github.com/mjyoke1111/game-trailers/network/members"><img src="docs/badge-forks.svg" alt="GitHub Forks"></a>
 <a href="https://buymeacoffee.com/mjyoke1111"><img src="docs/badge-buy-me-a-coffee.svg" alt="Buy Me a Coffee"></a>
